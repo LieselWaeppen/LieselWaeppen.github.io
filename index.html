@@ -1,42 +1,76 @@
----
-layout: default
-title: Liesel Wäppen, One, Two, Go!
-type: index
----
-<!-- Main -->
-<div class="wrapper style2">
-
-	<article id="main" class="container special">
-		<a href="#" class="image featured"><img src="img/Main.jpg" alt="" /></a>
-		<header>
-			<h2><a href="#">Über uns</a></h2>
-			<p>Weit hinten, hinter den Wortbergen, fern der Länder Vokalien und Konsonantien leben die Blindtexte. 
-			Abgeschieden wohnen sie in Buchstabhausen an der Küste des Semantik, eines großen Sprachozeans. 
-			Ein kleines Bächlein namens Duden fließt durch ihren Ort und versorgt sie mit den nötigen Regelialien. 
-			Es ist ein paradiesmatisches Land, in dem einem gebratene Satzteile in den Mund fliegen.</p>
-		</header>
-
-		<p>Nicht einmal von der allmächtigen Interpunktion werden die Blindtexte beherrscht – ein geradezu unorthographisches 
-		Leben. Eines Tages aber beschloß eine kleine Zeile Blindtext, ihr Name war Lorem Ipsum, hinaus zu gehen in die 
-		weite Grammatik. Der große Oxmox riet ihr davon ab, da es dort wimmele von bösen Kommata, wilden Fragezeichen 
-		und hinterhältigen Semikoli, doch das Blindtextchen ließ sich nicht beirren.</p>
-
-		<p>Es packte seine sieben Versalien, schob sich sein Initial in den Gürtel und machte sich auf den Weg. 
-		Als es die ersten Hügel des Kursivgebirges erklommen hatte, warf es einen letzten Blick zurück auf die 
-		Skyline seiner Heimatstadt Buchstabhausen, die Headline von Alphabetdorf und die Subline seiner eigenen Straße, 
-		der Zeilengasse. Wehmütig lief ihm eine rhetorische Frage über die Wange, dann setzte es seinen Weg fort.</p>
-
-		<p>Unterwegs traf es eine Copy. Die Copy warnte das Blindtextchen, da, wo sie herkäme wäre sie zigmal umgeschrieben 
-		worden und alles, was von ihrem Ursprung noch übrig wäre, sei das Wort "und" und das Blindtextchen solle umkehren und 
-		wieder in sein eigenes, sicheres Land zurückkehren.</p>
-
-		<p>Doch alles Gutzureden konnte es nicht überzeugen und so dauerte es nicht lange, bis ihm ein paar heimtückische 
-		Werbetexter auflauerten, es mit Longe und Parole betrunken machten und es dann in ihre Agentur schleppten, 
-		wo sie es für ihre Projekte wieder und wieder mißbrauchten. Und wenn es nicht umgeschrieben wurde, 
-		dann benutzen Sie es immernoch.</p>
-		<footer>
-			<a href="blog" class="button">Weiterlesen</a>
-		</footer>
-	</article>
-
-</div>
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Liesel Waeppen</title>
+<style>
+  html, body { height: 100%; margin: 0; }
+  body {
+    font-family: Georgia, "Times New Roman", serif;
+    color: #3b3a36;
+    background: #f4efe6;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    position: relative;
+  }
+  svg.bg { position: absolute; inset: 0; width: 100%; height: 100%; }
+  main { position: relative; text-align: center; padding: 2rem; }
+  h1 { font-weight: 400; font-size: clamp(2rem, 6vw, 3.4rem); letter-spacing: .04em; margin: 0 0 .5rem; }
+  p { margin: 0; font-style: italic; color: #6b675d; font-size: 1.1rem; }
+</style>
+</head>
+<body>
+  <svg class="bg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <defs>
+      <filter id="rough" x="-5%" y="-5%" width="110%" height="110%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="4" result="n"/>
+        <feDisplacementMap in="SourceGraphic" in2="n" scale="5"/>
+      </filter>
+    </defs>
+    <g filter="url(#rough)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <!-- Sonne -->
+      <circle cx="930" cy="170" r="62" fill="#f2cf8a" fill-opacity=".55" stroke="#c8963e" stroke-width="3"/>
+      <g stroke="#c8963e" stroke-width="2.5">
+        <path d="M930 70v-24M930 270v24M830 170h-24M1030 170h24M860 100l-17-17M1000 240l17 17M1000 100l17-17M860 240l-17 17"/>
+      </g>
+      <!-- Wolken -->
+      <path d="M170 150c-30 0-40-35-12-44 8-30 52-30 62-2 28-4 42 34 14 46z" stroke="#8d99a6" stroke-width="3" fill="#fff" fill-opacity=".6"/>
+      <path d="M520 100c-24 0-32-28-10-36 6-24 42-24 50-2 22-3 34 28 12 38z" stroke="#8d99a6" stroke-width="3" fill="#fff" fill-opacity=".6"/>
+      <!-- Hügel -->
+      <path d="M-20 560c150-120 300-120 450-30s280 70 420-40 260-60 370 20v330H-20z" fill="#b9cfa0" fill-opacity=".7" stroke="#6f8a57" stroke-width="3"/>
+      <path d="M-20 650c180-90 320-70 480-10s300 50 460-20 220-30 300 10v170H-20z" fill="#9dbb84" fill-opacity=".75" stroke="#5f7c48" stroke-width="3"/>
+      <!-- Weg -->
+      <path d="M560 800c20-60 70-90 40-140s-90-60-60-110" stroke="#c9b48a" stroke-width="16" opacity=".8"/>
+      <path d="M560 800c20-60 70-90 40-140s-90-60-60-110" stroke="#f4efe6" stroke-width="5" stroke-dasharray="2 16" opacity=".9"/>
+      <!-- Baum links -->
+      <path d="M180 690c4-60 2-110 0-160" stroke="#6b4f35" stroke-width="9"/>
+      <circle cx="180" cy="500" r="62" fill="#7da35f" fill-opacity=".8" stroke="#4f6e3a" stroke-width="3"/>
+      <circle cx="140" cy="530" r="38" fill="#8db46d" fill-opacity=".8" stroke="#4f6e3a" stroke-width="3"/>
+      <circle cx="222" cy="535" r="40" fill="#8db46d" fill-opacity=".8" stroke="#4f6e3a" stroke-width="3"/>
+      <!-- Baum rechts -->
+      <path d="M1010 700c3-50 2-90 0-130" stroke="#6b4f35" stroke-width="8"/>
+      <path d="M1010 585l-50 18 50-70 50 70z" fill="#6f9559" fill-opacity=".85" stroke="#4f6e3a" stroke-width="3"/>
+      <path d="M1010 540l-42 15 42-60 42 60z" fill="#7da35f" fill-opacity=".85" stroke="#4f6e3a" stroke-width="3"/>
+      <!-- Blumen -->
+      <g stroke="#5f7c48" stroke-width="2.5">
+        <path d="M330 720v-34M360 735v-30M400 715v-28M820 730v-32M860 718v-28"/>
+      </g>
+      <g stroke="#b5555a" stroke-width="2.5" fill="#e79a9e">
+        <circle cx="330" cy="680" r="8"/><circle cx="400" cy="681" r="8"/><circle cx="860" cy="690" r="8"/>
+      </g>
+      <g stroke="#c8963e" stroke-width="2.5" fill="#f2cf8a">
+        <circle cx="360" cy="699" r="8"/><circle cx="820" cy="692" r="8"/>
+      </g>
+      <!-- Vögel -->
+      <path d="M700 230q12-14 24 0q12-14 24 0M770 280q9-10 18 0q9-10 18 0" stroke="#55524a" stroke-width="2.5"/>
+    </g>
+  </svg>
+  <main>
+    <h1>Liesel Waeppen</h1>
+    <p>Hier entsteht etwas Neues.</p>
+  </main>
+</body>
+</html>
