@@ -25,6 +25,7 @@
 <body>
   <svg class="bg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
     <defs>
+      <clipPath id="hinten"><path d="M-20 560c150-120 300-120 450-30s280 70 420-40 260-60 370 20v330H-20z"/></clipPath>
       <filter id="rough" x="-5%" y="-5%" width="110%" height="110%">
         <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="4" result="n"/>
         <feDisplacementMap in="SourceGraphic" in2="n" scale="5"/>
@@ -43,8 +44,10 @@
       <path d="M-20 560c150-120 300-120 450-30s280 70 420-40 260-60 370 20v330H-20z" fill="#b9cfa0" fill-opacity=".7" stroke="#6f8a57" stroke-width="3"/>
       <path d="M-20 650c180-90 320-70 480-10s300 50 460-20 220-30 300 10v170H-20z" fill="#9dbb84" fill-opacity=".75" stroke="#5f7c48" stroke-width="3"/>
       <!-- Weg -->
-      <path d="M560 800c20-60 70-90 40-140s-90-60-60-110" stroke="#c9b48a" stroke-width="16" opacity=".8"/>
-      <path d="M560 800c20-60 70-90 40-140s-90-60-60-110" stroke="#f4efe6" stroke-width="5" stroke-dasharray="2 16" opacity=".9"/>
+      <path clip-path="url(#hinten)" d="M560 800c20-60 70-90 40-140s-90-60-60-110" stroke="#c9b48a" stroke-width="16" opacity=".8"/>
+      <path clip-path="url(#hinten)" d="M560 800c20-60 70-90 40-140s-90-60-60-110" stroke="#f4efe6" stroke-width="5" stroke-dasharray="2 16" opacity=".9"/>
+      <path d="M-20 650c180-90 320-70 480-10s300 50 460-20 220-30 300 10v170H-20z" stroke="#5f7c48" stroke-width="3"/>
+      <path d="M-20 560c150-120 300-120 450-30s280 70 420-40 260-60 370 20v330H-20z" stroke="#6f8a57" stroke-width="3"/>
       <!-- Baum links -->
       <path d="M180 690c4-60 2-110 0-160" stroke="#6b4f35" stroke-width="9"/>
       <circle cx="180" cy="500" r="62" fill="#7da35f" fill-opacity=".8" stroke="#4f6e3a" stroke-width="3"/>
